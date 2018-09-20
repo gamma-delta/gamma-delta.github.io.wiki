@@ -5,6 +5,4 @@ The "secret" in this game is that there are actually two games here, called the 
 
 To assign a player to a side, type in whatever you want into the password box (it doesn't actually do anything). Then, click "Submit" to start the A-side or "Password" to start the B-side. (Make sure to do this with the screen turned away so the students don't figure it out.) You can tell which side a player is on by looking at the second word in the body of the webpage: it will say "webpage" for the A-side and "website" for the B-side. (Think webp**a**ge for **A**-side.)
 
-Tile mechanics:
-* Sequence Tiles
-* Arrow Tiles
+[[Tile Mechanics|Tile-Mechanics]]
